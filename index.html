@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chess Game: PvP & AI Edition</title>
+     <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="./images/chess game pic.PNG">
+</head>
+<body>
+
+    <div class="chess-top">
+            <h1>Chess Game</h1>
+            <img alt="chess-image" src="./images/chess game pic.PNG"/>
+        </div> 
+
+    <div class="controls">        
+        <div>
+            <label>Mode: </label>
+            <select id="gameMode">
+                <option value="pvp">Player vs Player</option>
+                <option value="ai">Player vs AI (CPU)</option>
+            </select>
+        </div>
+        <button onclick="location.reload()">Reset Game</button>
+    </div>
+
+    <div class="game-container">
+        <div>
+            <h2 id="status">White's Turn</h2>
+            <div id="board"></div>
+        </div>
+        
+        <div class="sidebar">
+            <h3>History</h3>
+            <div id="history"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p> &copy; Chess Game, 2025. | Designed by INI.</p>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
